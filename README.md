@@ -18,6 +18,8 @@ Usage Coach is a skill for Claude that looks at how you use Claude and shows you
 - It doesn't save the report, or any conclusion about you, to memory.
 - It works best when "Search and reference chats" is turned on in Claude's settings (paid plans). Without it, the review sees only the current chat and your saved memory.
 
+Full privacy policy: [PRIVACY.md](PRIVACY.md)
+
 ## Not affiliated with Anthropic
 
 Usage Coach is a community plugin made by Wayne Hardin. It is not made or endorsed by Anthropic.

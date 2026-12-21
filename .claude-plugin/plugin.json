@@ -7,5 +7,10 @@
     "name": "Wayne Hardin"
   },
   "license": "MIT",
-  "keywords": ["productivity", "prompting", "coaching", "tips"]
+  "keywords": ["productivity", "prompting", "coaching", "tips"],
+  "homepage": "https://github.com/diamondd122122-hub/hardin-usage-coach",
+  "repository": "https://github.com/diamondd122122-hub/hardin-usage-coach",
+  "documentationUrl": "https://github.com/diamondd122122-hub/hardin-usage-coach#readme",
+  "supportUrl": "https://github.com/diamondd122122-hub/hardin-usage-coach/issues",
+  "privacyPolicyUrl": "https://github.com/diamondd122122-hub/hardin-usage-coach/blob/main/PRIVACY.md"
 }
