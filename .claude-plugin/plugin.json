@@ -1,0 +1,11 @@
+{
+  "name": "hardin-usage-coach",
+  "displayName": "Usage Coach",
+  "version": "1.0.0",
+  "description": "Reviews your own recent Claude chats when you ask, and gives a short, private report on how to get more out of Claude.",
+  "author": {
+    "name": "Wayne Hardin"
+  },
+  "license": "MIT",
+  "keywords": ["productivity", "prompting", "coaching", "tips"]
+}
