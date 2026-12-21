@@ -24,7 +24,7 @@ Say "coach me", "Run usage coach" or "How can I use Claude better?" and it picks
 
 ## What it does and doesn't do
 
-- It is one instruction file, `skills/usage-coach/SKILL.md`. It has no code, no scripts, no connectors and no network calls.
+- It is a single instruction file. It has no code, no scripts, no connectors and no network calls.
 - It runs only when you ask for it.
 - It uses Claude's built-in chat search to read your own recent chats, in your own account. It sends nothing anywhere else.
 - It talks about how you use Claude, not about you. No personality types and no guesses about your life.
@@ -32,9 +32,9 @@ Say "coach me", "Run usage coach" or "How can I use Claude better?" and it picks
 - It doesn't save the report, or any conclusion about you, to memory. It saves a fact you told it only if you say yes.
 - The checkup works best when "Search and reference chats" is turned on in Claude's settings (paid plans). Without it, the checkup sees only the current chat and your saved memory, and it runs the quick start instead when there's too little to go on.
 
-Full privacy policy: [PRIVACY.md](PRIVACY.md)
+Full privacy policy: the PRIVACY file in this repository.
 
-What's new: [CHANGELOG.md](CHANGELOG.md)
+What's new: the CHANGELOG file in this repository.
 
 ## Not affiliated with Anthropic
 
@@ -42,4 +42,4 @@ Usage Coach is a community plugin made by Wayne Hardin. It is not made or endors
 
 ## License
 
-MIT. See `LICENSE`.
+MIT. See the LICENSE file.

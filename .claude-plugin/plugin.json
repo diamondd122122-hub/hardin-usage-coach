@@ -1,7 +1,7 @@
 {
   "name": "hardin-usage-coach",
   "displayName": "Usage Coach",
-  "version": "2.0.2",
+  "version": "2.0.3",
   "description": "Gets you good at Claude fast: a personal quick start for new users, a private checkup of your own chats, and prompt fixes. Runs only when you ask.",
   "author": {
     "name": "Wayne Hardin"
