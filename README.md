@@ -1,12 +1,26 @@
 # Usage Coach
 
-Usage Coach is a skill for Claude that looks at how you use Claude and shows you how to get more out of it. Ask "Run usage coach" or "How can I use Claude better?" and Claude reads your own recent chats and gives you a short, private report:
+Usage Coach is a skill for Claude that gets you good at Claude, fast. It runs only when you ask, and what it gives you is for you alone.
 
-- How you use Claude, and what you already do well
-- What you're leaving on the table: requests that took extra rounds, things you keep retyping, jobs you redo by hand, features that fit your work, and loose ends
-- One of your real requests rewritten as a "whole job": goal, situation, limits, what done looks like, and what to check
-- Three small habits to try this week
-- On later runs, what improved since last time
+Say "coach me", "Run usage coach" or "How can I use Claude better?" and it picks the right mode.
+
+**Quick start** (new to Claude, or not much chat history yet)
+
+- Asks up to 3 quick questions: what fills your days, one thing you'd love off your plate, and how you like answers
+- Starts on that one thing right away, so you get a real result in your first session
+- Gives you a starter kit: 5 ready-to-copy prompts built for your life, "when this happens, do this" tips, instructions you can paste into your settings, and facts worth saving to memory (saved only if you say yes)
+
+**Checkup** (you've been using Claude a while)
+
+- Reads your own recent chats and places you on a 5-level ladder, from Searcher to Systems builder, with the one move that gets you to the next level
+- What's working, and your top 3 fixes, each as "next time you ___, do ___"
+- How an expert would run the thing you use Claude for most
+- One of your real requests, rebuilt
+- On later runs, what changed since last time
+
+**Prompt fix**
+
+- Paste a request and get it back rebuilt with the "new-hire test": would a sharp new hire know exactly what to do from your message?
 
 ## What it does and doesn't do
 
@@ -14,11 +28,13 @@ Usage Coach is a skill for Claude that looks at how you use Claude and shows you
 - It runs only when you ask for it.
 - It uses Claude's built-in chat search to read your own recent chats, in your own account. It sends nothing anywhere else.
 - It talks about how you use Claude, not about you. No personality types and no guesses about your life.
-- It leaves sensitive chats (health, money trouble, relationships, legal trouble, grief) out of the report unless you ask about them.
-- It doesn't save the report, or any conclusion about you, to memory.
-- It works best when "Search and reference chats" is turned on in Claude's settings (paid plans). Without it, the review sees only the current chat and your saved memory.
+- It leaves sensitive chats (health, money trouble, relationships, legal trouble, grief) out of the report unless you ask about them, and it doesn't name other people from your chats.
+- It doesn't save the report, or any conclusion about you, to memory. It saves a fact you told it only if you say yes.
+- The checkup works best when "Search and reference chats" is turned on in Claude's settings (paid plans). Without it, the checkup sees only the current chat and your saved memory, and it runs the quick start instead when there's too little to go on.
 
 Full privacy policy: [PRIVACY.md](PRIVACY.md)
+
+What's new: [CHANGELOG.md](CHANGELOG.md)
 
 ## Not affiliated with Anthropic
 
