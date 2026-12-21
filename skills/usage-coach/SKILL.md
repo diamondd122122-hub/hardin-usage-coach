@@ -73,7 +73,7 @@ Place people by their typical request, not their best one. Each level has one mo
 ### Starter prompt recipe
 Each prompt is a real job that comes up in their life, plus the new-hire elements, plus one move they haven't used yet, with [blanks] for the specifics. Mix them: one from a photo or file, one that makes something to keep, one that researches something current, one for a chore they repeat, one for planning or deciding. The bar (don't copy these; write theirs):
 - "Here's a photo of [the job]. I'm a [trade] quoting it for a homeowner in [town]. List materials and rough labor hours, flag anything I might miss, and make it a one-page quote I can text them."
-- "Plan 5 weeknight dinners for [4 people, one picky 6-year-old], under $[80] total, 30 minutes max each. Give me one grocery list sorted by store section."
+- "Plan 5 weeknight dinners for [4 people, one picky 6-year-old], under [80 dollars] total, 30 minutes max each. Give me one grocery list sorted by store section."
 - "Here's a job posting: [paste]. Here's my work history: [paste]. Rewrite my resume to fit it, then give me the 3 questions they'll most likely ask and strong answers in my own words."
 
 ## Checkup

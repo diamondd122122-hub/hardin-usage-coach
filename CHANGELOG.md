@@ -1,6 +1,6 @@
 # Changelog
 
-## 2.0.2 (December 21, 2026)
+## 2.0.3 (December 21, 2026)
 
 - New quick start for people new to Claude: up to 3 questions, a first real result right away, and a starter kit built for your life (5 prompts, "when this happens, do this" tips, instructions to paste into your settings, and facts worth saving to memory, saved only if you say yes).
 - New 5-level ladder (Searcher, Briefer, Maker, Delegator, Systems builder), with one move up for each level.
@@ -8,7 +8,7 @@
 - The checkup now names what's working, gives each fix as "next time you ___, do ___", and shows how an expert would run the thing you use Claude for most.
 - 10 moves the coach picks from, such as sending a photo instead of describing it, letting Claude ask questions first, and double-checking anything involving money, health or legal matters.
 - Every tip has to come from your own chats or answers. Generic advice gets cut.
-- Versions 2.0.0 and 2.0.1 were never published.
+- Versions 2.0.0 to 2.0.2 were never published.
 
 ## 1.0.0 (December 20, 2026)
 
