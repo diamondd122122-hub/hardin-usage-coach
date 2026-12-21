@@ -1,6 +1,6 @@
 ---
 name: usage-coach
-description: Use when someone asks how they use Claude, how to get more out of it, or to review or coach them on their own chats: reads recent chats and gives a short, private coaching report.
+description: "Use when someone asks how they use Claude, how to get more out of it, or to review or coach them on their own chats: reads recent chats and gives a short, private coaching report."
 ---
 
 # Usage coach
