@@ -6,15 +6,15 @@ Usage Coach is a skill for Claude. It is a single instruction file. It has no co
 
 ## What it reads
 
-When you ask for it, Usage Coach tells Claude to use your own recent chats, your saved memory, your preferences and your answers to its quick-start questions, using Claude's built-in tools, inside your own Claude account. It never reads anyone else's chats, and it runs only when you ask for it.
+Usage Coach works only from what you type or paste into the chat while you use it, such as your answers to its questions or a request you want improved. It doesn't read your past chats, chat summaries, saved memory or files, and it runs only when you ask for it.
 
 ## What it does with that information
 
-Claude uses what it reads to write your report or your starter kit for you. The report talks about how you use Claude, not about you. It leaves sensitive chats out unless you ask about them, and it doesn't name other people from your chats.
+Claude uses what you share to coach you in the same chat. The coaching talks about how you use Claude, not about you, and it doesn't repeat details about other people from anything you paste.
 
 ## What it stores or sends
 
-Usage Coach itself stores nothing and sends nothing anywhere. It tells Claude not to save the report, or any conclusion about you, to memory. If Claude offers to save a fact you told it, such as how you like your answers, it saves it to your own Claude memory only if you say yes, in your words. If your Claude can make documents, your starter kit may be saved as a document in your own account. Your chats stay in your Claude account, under Anthropic's own privacy policy: https://www.anthropic.com/legal/privacy
+Usage Coach stores nothing and sends nothing anywhere. It tells Claude not to save anything about you, to memory or anywhere else. If you ask for your starter kit as a document, Claude makes it in your own Claude account, like any document you ask for. Your chats stay in your Claude account, under Anthropic's own privacy policy: https://www.anthropic.com/legal/privacy
 
 ## Children
 
